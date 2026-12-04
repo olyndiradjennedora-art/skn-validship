@@ -1,0 +1,125 @@
+---
+import '../styles/global.css';
+
+const services = [
+  ['01', 'Recherche d’articles', 'Nous trouvons les produits qui correspondent à vos envies, vos références et votre budget.'],
+  ['02', 'Validation des commandes', 'Nous vous accompagnons dans la vérification et la validation des paniers compatibles.'],
+  ['03', 'Suivi des colis', 'Nous vous informons de l’évolution de votre commande à chaque étape disponible.'],
+  ['04', 'Assistance à la livraison', 'Nous organisons la remise de votre colis selon les modalités convenues ensemble.'],
+];
+
+const steps = [
+  ['01', 'Votre demande', 'Transmettez les liens, références ou images des articles souhaités.'],
+  ['02', 'Étude et frais', 'Nous vérifions votre demande et préparons un récapitulatif des coûts.'],
+  ['03', 'Votre confirmation', 'Vous confirmez la commande et procédez au paiement convenu.'],
+  ['04', 'Commande validée', 'Nous vérifions les articles puis validons la commande sur la plateforme.'],
+  ['05', 'Suivi du colis', 'Nous suivons l’acheminement et vous informons des évolutions.'],
+  ['06', 'Remise', 'À l’arrivée, nous organisons la remise du colis selon les modalités prévues.'],
+];
+
+const values = [
+  ['Confiance', 'Établir une relation transparente avec chaque client.'],
+  ['Accessibilité', 'Permettre au plus grand nombre d’accéder aux plateformes internationales.'],
+  ['Transparence', 'Communiquer clairement les frais, les conditions et les étapes.'],
+  ['Accompagnement & écoute', 'Des conseils personnalisés, sans vous laisser seul face aux démarches.'],
+  ['Engagement', 'Assurer un suivi sérieux de chaque demande confiée à SKN.'],
+];
+---
+
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="SKN Valid&Ship vous accompagne dans vos achats internationaux : recherche d’articles, commande, suivi et livraison en République centrafricaine." />
+    <meta name="theme-color" content="#000000" />
+    <title>SKN Valid&Ship — Commandez le monde depuis chez vous</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container-shell header-inner">
+        <a href="#accueil" class="brand" aria-label="SKN Valid&Ship, accueil">
+          <span class="brand-mark">SKN</span><span class="brand-name">Valid&Ship</span>
+        </a>
+        <nav class="desktop-nav" aria-label="Navigation principale">
+          <a href="#agence">L’agence</a><a href="#services">Services</a><a href="#methode">Comment ça marche</a><a href="#contact">Contact</a>
+        </nav>
+        <a href="#contact" class="header-cta">Faire une demande <span>↗</span></a>
+        <button id="menu-toggle" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      </div>
+      <nav id="mobile-menu" class="mobile-menu container-shell" aria-label="Navigation mobile" hidden>
+        <a href="#agence">L’agence</a><a href="#services">Services</a><a href="#methode">Comment ça marche</a><a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="accueil" class="hero">
+        <div class="container-shell hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow coral">Assistance aux achats internationaux</p>
+            <h1 class="display">Commandez le monde <span>depuis chez vous.</span></h1>
+            <p class="hero-intro">Recherche d’articles, validation des commandes, suivi des colis et livraison : nous vous accompagnons à chaque étape, depuis la République centrafricaine.</p>
+            <a href="#contact" class="button button-coral">Parler de mon achat <span>↗</span></a>
+          </div>
+          <div class="hero-art" aria-label="Illustration du parcours de livraison">
+            <div class="art-circle"></div>
+            <svg class="route-line" viewBox="0 0 570 210" fill="none" aria-hidden="true"><path d="M22 111C137 24 195 198 314 110S470 32 535 81" stroke="white" stroke-width="2" stroke-dasharray="5 9"/><circle cx="22" cy="111" r="7" fill="white"/><circle cx="535" cy="81" r="8" fill="#000" stroke="#fff" stroke-width="4"/></svg>
+            <div class="parcel parcel-back"><i></i><b></b></div>
+            <div class="parcel parcel-front"><i></i><b></b><span>SKN</span></div>
+            <div class="art-caption"><span class="caption-dot"></span><span>Votre commande, suivie avec attention</span></div>
+          </div>
+        </div>
+        <div class="platform-strip"><div class="container-shell platform-inner"><span class="platform-label">Vos plateformes préférées</span><div class="platform-logos"><span>SHEIN</span><span>Amazon</span><span>AliExpress</span><span>Temu</span><span>Alibaba</span><span>ZARA</span></div></div></div>
+      </section>
+
+      <section id="agence" class="section about-section">
+        <div class="container-shell">
+          <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-mark"></span>L’agence</p><h2 class="display">Qui sommes-nous&nbsp;?</h2></div><p class="section-lead">Nous rendons les achats en ligne internationaux plus simples et plus accessibles depuis la République centrafricaine.</p></div>
+          <div class="about-body">
+            <div class="about-copy"><p><strong>SKN Valid&Ship</strong> est une agence en ligne spécialisée dans l’assistance aux achats internationaux. Nous aidons nos clients à accéder aux produits de différentes plateformes, à faire valider leurs commandes et à suivre leur acheminement.</p><p>Notre accompagnement répond aux obstacles que rencontrent de nombreux acheteurs : accès aux sites, moyens de paiement, livraison ou suivi des commandes. Chaque demande est traitée avec écoute, clarté et attention.</p><div class="obstacle-list"><span>Accès aux sites</span><span>Moyens de paiement</span><span>Livraison</span><span>Suivi des commandes</span></div></div>
+            <div class="mission-grid"><article class="mission-card mission-black"><p class="eyebrow coral">Notre mission</p><h3>Faciliter l’accès aux achats internationaux en République centrafricaine.</h3></article><article class="mission-card mission-coral"><p class="eyebrow">Notre vision</p><h3>Rendre le commerce en ligne international plus rapide, plus accessible et plus simple en Afrique.</h3></article></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section services-section">
+        <div class="container-shell">
+          <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-mark"></span>Ce que nous faisons pour vous</p><h2 class="display">Nos services</h2></div><p class="section-lead">Un accompagnement personnalisé, depuis votre première recherche jusqu’à la remise de votre colis.</p></div>
+          <div class="services-grid">{services.map(([n, title, text]) => <article class="service-card"><span class="service-number">{n}</span><h3>{title}</h3><p>{text}</p><a href="#contact" aria-label={`En savoir plus : ${title}`}>En savoir plus <span>↗</span></a></article>)}</div>
+          <div class="advice-band"><div><p class="eyebrow coral">Besoin d’un conseil&nbsp;?</p><h3>Informez-vous avant de commander.</h3><p>Nous vous expliquons les modalités d’achat, les frais, les délais indicatifs et les conditions de votre commande.</p></div><a href="#contact" class="text-link">Poser une question <span>↗</span></a></div>
+        </div>
+      </section>
+
+      <section id="methode" class="section process-section">
+        <div class="container-shell">
+          <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-mark"></span>Comment ça marche</p><h2 class="display">Six étapes claires.</h2></div><p class="section-lead">De votre demande à la réception de votre colis, nous vous guidons tout au long du parcours.</p></div>
+          <div class="steps-grid">{steps.map(([n, title, text]) => <article class="step-card"><span>{n}</span><h3>{title}</h3><p>{text}</p></article>)}</div>
+        </div>
+      </section>
+
+      <section class="values-section"><div class="container-shell values-layout"><div class="values-heading"><p class="eyebrow coral">Ce qui nous guide</p><h2 class="display">Nos valeurs</h2><p>La qualité de l’accompagnement commence par une relation de confiance.</p></div><div class="values-list">{values.map(([title, text]) => <article><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
+
+      <section class="section platforms-section"><div class="container-shell platform-panel"><div class="platform-panel-heading"><div><p class="eyebrow coral">Les plateformes</p><h2 class="display">Vos envies, sans frontières.</h2></div><p>Nous vous accompagnons pour vos achats sur les plateformes internationales.</p></div><div class="platform-groups"><div><span>Grandes marketplaces</span><div class="platform-tags"><b>SHEIN</b><b>Amazon</b><b>AliExpress</b><b>Temu</b></div></div><div><span>Achats en gros</span><div class="platform-tags"><b class="tag-coral">Alibaba</b></div></div><div><span>Boutique de marque</span><div class="platform-tags"><b class="tag-coral">ZARA</b></div></div></div></div></section>
+
+      <section id="contact" class="contact-section"><div class="container-shell contact-inner"><div><p class="eyebrow">À vous de jouer</p><h2 class="display">Prêt à commander à l’international&nbsp;?</h2><p>Envoyez-nous le lien de votre panier ou une photo de l’article : nous étudions votre demande et vous accompagnons jusqu’à la remise de votre colis.</p></div><a href="https://wa.me/NUMERO_A_COMPLETER" class="button button-dark">Nous écrire sur WhatsApp <span>↗</span></a><small>Remplacez le numéro provisoire par le contact officiel de l’agence avant la mise en ligne.</small></div></section>
+    </main>
+
+    <footer class="site-footer"><div class="container-shell footer-main"><a href="#accueil" class="brand"><span class="brand-mark">SKN</span><span class="brand-name">Valid&Ship</span></a><p>Commandez le monde depuis chez vous.<br />Votre partenaire d’achats internationaux en RCA.</p><a href="#contact" class="footer-contact">Parlons de votre projet <span>↗</span></a></div><div class="container-shell footer-bottom"><span>© {new Date().getFullYear()} SKN Valid&Ship. Tous droits réservés.</span><span>République centrafricaine</span></div></footer>
+
+    <script>
+      const toggle = document.querySelector<HTMLButtonElement>('#menu-toggle');
+      const menu = document.querySelector<HTMLElement>('#mobile-menu');
+      toggle?.addEventListener('click', () => {
+        const expanded = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!expanded));
+        menu?.toggleAttribute('hidden', expanded);
+      });
+      menu?.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+        menu.setAttribute('hidden', '');
+        toggle?.setAttribute('aria-expanded', 'false');
+      }));
+    </script>
+  </body>
+</html>
